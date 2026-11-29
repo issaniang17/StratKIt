@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
-import montagneVu1 from "../../assets/loginBg/montagne1.png";
-import montagneVu2 from "../../assets/loginBg/montagne2.png";
-import montagneVu3 from "../../assets/loginBg/montagne3.png";
+import montagneVu1 from "../../assets/loginBg/montagne1.webp";
+import montagneVu2 from "../../assets/loginBg/montagne2.webp";
+import montagneVu3 from "../../assets/loginBg/montagne3.webp";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 const LoginBg = () => {
