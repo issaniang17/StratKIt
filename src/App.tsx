@@ -18,6 +18,7 @@ import Messages from "./pages/dashboard/messages";
 import Customers from "./pages/dashboard/customers";
 import Settings from "./pages/dashboard/settings";
 import UserPage from "./pages/user-page";
+import FetchFakeApi from "./pages/fetchFakeApi";
 
 
 function App() {
@@ -29,6 +30,7 @@ function App() {
           <Route path="/services" element={<Services />} />
           <Route path="/services/:id" element={<ServiceDetail />} />
           <Route path="/Contact" element={<ContactPage />} />
+          <Route path="/products" element={<FetchFakeApi/>}/>
         </Route>
         <Route path="/user" element={<UserPage/>}/>
         <Route path="auth" element={<AuthLayout/>}>
